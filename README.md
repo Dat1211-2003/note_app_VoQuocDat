@@ -1,4 +1,5 @@
 # note_app
+<img width="328" height="714" alt="image" src="https://github.com/user-attachments/assets/de372b09-0745-4cab-b8bd-3392995da81c" />
 
 A new Flutter project.
 
